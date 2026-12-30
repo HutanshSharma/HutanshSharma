@@ -52,36 +52,31 @@ My focus is on building scalable applications, designing intuitive user experien
 
 ### Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,typescript,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,typescript,html,css,bash&theme=dark" />
 </p>
 
 ### Frameworks & Libraries
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,fastapi,flask,bootstrap,tailwind,qt&theme=dark" />
+  <img alt="GSAP, SQLAlchemy, PyQt" src="https://github-readme-self.vercel.app/api/skills?style=tiles&items=gsap,sqlalchemy,pyqt" />
 </p>
-
-<p align="center">GSAP, SQLAlchemy, PyQt</p>
 
 ### AI & Machine Learning
 <p align="center">
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" />
+  <img alt="Hugging Face, ONNX Runtime, Ollama" src="https://github-readme-self.vercel.app/api/skills?style=tiles&items=huggingface,onnx,ollama" />
 </p>
-
-<p align="center">Hugging Face, ONNX Runtime, Ollama</p>
 
 ### Databases
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb&theme=dark" />
 </p>
 
-<p align="center">SQL</p>
-
 ### Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github&theme=dark" />
+  <img alt="Jupyter, Qt Creator" src="https://github-readme-self.vercel.app/api/skills?style=tiles&items=jupyter,qtcreator" />
 </p>
-
-<p align="center">Jupyter, Qt Creator, pgAdmin 4</p>
 
 <br>
 
